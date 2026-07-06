@@ -1,0 +1,25 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Automation exercise project" >
+
+    <test name="E2E test" >
+
+        <groups>
+            <define name="all">
+                <include name="E2E" />
+            </define>
+
+            <run>
+                <include name="all"/>
+            </run>
+        </groups>
+
+        <classes>
+            <class name="com.automationexercise.testcases.AddProductInCartTest"/>
+            <class name="com.automationexercise.testcases.LoginTest"/>
+            <class name="com.automationexercise.testcases.LogoutTest"/>
+            <class name="com.automationexercise.testcases.PlaceOrderTest"/>
+            <class name="com.automationexercise.testcases.SearchProductTest"/>
+            <class name="com.automationexercise.testcases.SignUpTest"/>
+        </classes>
+    </test>
+</suite>
