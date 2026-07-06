@@ -106,7 +106,3 @@ mvn clean test
 ## 👨‍💻 Author
 
 **Salah Eldin Ebrahim Amin**
-
-
-LinkedIn:
-> Add your LinkedIn profile link here
